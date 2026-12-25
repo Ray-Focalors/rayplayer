@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512"
+     height="512"
+     viewBox="0 0 512 512">
+
+    <rect x="84.5" y="126"
+          width="342" height="87"
+          rx="43.5" ry="43.5"
+          fill="none"
+          stroke="#FFFFFF"
+          stroke-width="44"/>
+
+    <rect x="75" y="277"
+          width="362" height="42"
+          rx="21" ry="21"
+          fill="#FFFFFF"/>
+
+    <rect x="75" y="362"
+          width="362" height="42"
+          rx="21" ry="21"
+          fill="#FFFFFF"/>
+
+</svg>
